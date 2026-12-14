@@ -1,5 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Show question files in language statistics
-*.json linguist-detectable=true
+# Every file needs to be detected
+* linguist-detectable=true
+* linguist-documentation=false
